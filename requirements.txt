@@ -1,0 +1,6 @@
+# Core pipeline (generate / filter / dedup / tier / recipe ablation / report)
+# uses the Python standard library only — nothing to install.
+#
+# Optional, for exploration / testing:
+pandas>=2.0        # ad-hoc analysis of the emitted JSONL / stats
+pytest>=7.0        # test runner (suite also runs via python tests/test_pipeline.py)

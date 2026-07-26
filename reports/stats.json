@@ -1,0 +1,140 @@
+{
+  "config": {
+    "n": 5000,
+    "seed": 42,
+    "token_proxy": "whitespace-word"
+  },
+  "counts": {
+    "documents": 5000,
+    "kept": 4079,
+    "rejected": 921,
+    "retention_rate": 0.8158
+  },
+  "reject_by_filter": {
+    "F1_length": 155,
+    "F2_repetition": 161,
+    "F3_symbol": 127,
+    "F4_gibberish": 136,
+    "F5_duplicate": 200,
+    "F6_quality": 142
+  },
+  "filter_labels": {
+    "F1_length": "Length filter",
+    "F2_repetition": "Repetition filter",
+    "F3_symbol": "Symbol-ratio filter",
+    "F4_gibberish": "Gibberish filter",
+    "F5_duplicate": "Near-duplicate filter",
+    "F6_quality": "Quality-score filter"
+  },
+  "raw_domain_mix": {
+    "code": 0.2963,
+    "math": 0.1562,
+    "reasoning": 0.1799,
+    "long_qa": 0.2112,
+    "knowledge": 0.1564
+  },
+  "kept_domain_mix": {
+    "code": 0.298,
+    "math": 0.1597,
+    "reasoning": 0.1734,
+    "long_qa": 0.224,
+    "knowledge": 0.1448
+  },
+  "target_mix": {
+    "code": 0.2,
+    "math": 0.15,
+    "reasoning": 0.2,
+    "long_qa": 0.2,
+    "knowledge": 0.25
+  },
+  "tier_distribution": {
+    "high": 1424,
+    "medium": 1657,
+    "low": 998
+  },
+  "ablation": {
+    "results": [
+      {
+        "total_tokens": 300035,
+        "domain_mix": {
+          "code": 0.1724,
+          "math": 0.1482,
+          "reasoning": 0.177,
+          "long_qa": 0.2072,
+          "knowledge": 0.2951
+        },
+        "mix_kl": 0.0074,
+        "mean_quality": 0.6935,
+        "high_tier_frac": 0.3597,
+        "diversity": 0.6497,
+        "recipe": "domain_target_quality",
+        "composite": 1.9871
+      },
+      {
+        "total_tokens": 300160,
+        "domain_mix": {
+          "code": 0.203,
+          "math": 0.1518,
+          "reasoning": 0.202,
+          "long_qa": 0.1879,
+          "knowledge": 0.2553
+        },
+        "mix_kl": 0.0005,
+        "mean_quality": 0.6829,
+        "high_tier_frac": 0.3143,
+        "diversity": 0.6831,
+        "recipe": "domain_target",
+        "composite": 1.9762
+      },
+      {
+        "total_tokens": 300023,
+        "domain_mix": {
+          "code": 0.2648,
+          "math": 0.1491,
+          "reasoning": 0.1711,
+          "long_qa": 0.2376,
+          "knowledge": 0.1773
+        },
+        "mix_kl": 0.0268,
+        "mean_quality": 0.674,
+        "high_tier_frac": 0.2486,
+        "diversity": 0.719,
+        "recipe": "quality_weighted",
+        "composite": 1.9243
+      },
+      {
+        "total_tokens": 300040,
+        "domain_mix": {
+          "code": 0.284,
+          "math": 0.1511,
+          "reasoning": 0.1701,
+          "long_qa": 0.2349,
+          "knowledge": 0.1599
+        },
+        "mix_kl": 0.0395,
+        "mean_quality": 0.6689,
+        "high_tier_frac": 0.2268,
+        "diversity": 0.7287,
+        "recipe": "cleaned",
+        "composite": 1.9005
+      },
+      {
+        "total_tokens": 300049,
+        "domain_mix": {
+          "code": 0.302,
+          "math": 0.15,
+          "reasoning": 0.1675,
+          "long_qa": 0.2336,
+          "knowledge": 0.1469
+        },
+        "mix_kl": 0.0529,
+        "mean_quality": 0.6575,
+        "high_tier_frac": 0.206,
+        "diversity": 0.7271,
+        "recipe": "raw_uniform",
+        "composite": 1.8669
+      }
+    ],
+    "best": "domain_target_quality"
+  }
+}
